@@ -247,14 +247,9 @@ Para contribuir com o projeto:
 3. Push para a branch (`git push origin feature/AmazingFeature`)
 4. Abra um Pull Request
 
-## Licença
-
-Este projeto está sob a licença MIT.
-
 ## Contato
+Dev: Abimael Santos.
 
 Para dúvidas ou sugestões, entre em contato através do repositório.
-
 ---
 
-**Desenvolvido como teste técnico para desenvolvedor full-stack**
